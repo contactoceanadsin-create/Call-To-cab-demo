@@ -1,0 +1,6 @@
+{
+  "name": "Call To Cab",
+  "description": "Cab Service In Ahmedabad — 24x7 affordable one-way, round-trip, airport transfer, and outstation taxi booking across Gujarat starting at ₹10/km.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
